@@ -111,7 +111,7 @@ export default function LandingHero({ onOpen }) {
             lineHeight: 1.5,
           }}
         >
-          I made something for someone who makes my world a little more beautiful.
+          I made something for someone who makes my world a lot more beautiful.
         </motion.p>
 
         <motion.div
